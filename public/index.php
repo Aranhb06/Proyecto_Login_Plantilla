@@ -242,17 +242,12 @@ session_start()
         <button class="btn btn-primary w-100 py-2" type="submit">
           Log in
         </button>
-        <?php if (isset($_SESSION['message'])): ?>
-          <p class="mt-4 mb-3 text-body-secondary"><?=$_SESSION['message']; ?></p>
-        <?php endif; ?> 
         <p class="mt-5 mb-3 text-body-secondary">&copy; 2017–2026</p>
-
-
+        <?php if (isset($_SESSION['message'])): ?>
+          <p class="alert alert-danger"><?=$_SESSION['message']; ?></p>
+        <?php endif; ?> 
       </form>
     </main>
-    <script
-      src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"
-      class="astro-vvvwv3sm"
     ></script>
   </body>
 </html>
